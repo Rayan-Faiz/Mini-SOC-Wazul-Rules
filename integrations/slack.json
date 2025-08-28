@@ -1,0 +1,3 @@
+{
+  "text": "*SSH Brute-force Incident* : {{rule.description}}\n*Source IP:* {{data.srcip}} ({{data.geoip.country_name}})\n*Username:* {{data.username}}\n*Agent:* {{agent.name}}\n*Time:* {{timestamp}}"
+}

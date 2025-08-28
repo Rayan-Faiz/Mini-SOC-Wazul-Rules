@@ -1,0 +1,17 @@
+<decoders>
+  <!-- Normalize sshd failed password lines (handles 'invalid user' too) -->
+  <decoder name="ssh-failed-password-ext">
+    <prematch>sshd</prematch>
+    <program_name>sshd</program_name>
+    <regex offset="after_prematch">Failed password for (invalid user )?(\S+) from ([0-9a-fA-F\.:]+)</regex>
+    <order>user,srcip</order>
+  </decoder>
+
+  <!-- Normalize sshd accepted auth (password or publickey) -->
+  <decoder name="ssh-accepted-password-ext">
+    <prematch>sshd</prematch>
+    <program_name>sshd</program_name>
+    <regex offset="after_prematch">Accepted (password|publickey) for (\S+) from ([0-9a-fA-F\.:]+)</regex>
+    <order>auth_method,user,srcip</order>
+  </decoder>
+</decoders>
