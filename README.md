@@ -1,4 +1,4 @@
-# Mini SOC — Threat Incident Scenario
+# Mini SOC - Threat Incident Scenario
 
 This repository contains a complete, production-ready implementation for **Threat Incident Scenario**.
 
